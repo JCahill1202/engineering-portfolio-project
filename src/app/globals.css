@@ -70,3 +70,37 @@ body {
   font-family: var(--font-mono);
   letter-spacing: 0.02em;
 }
+
+/* Bold bottom edge for info/figure boxes, like a ticket stub or title-block rule */
+.box-pop {
+  border: 1px solid var(--border);
+  border-bottom: 3px solid var(--fg);
+}
+
+/* Hard-edged offset shadow for buttons and other primary interactive controls */
+.btn-pop {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-pop:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0 0 var(--fg);
+}
+
+/* Underline that draws in from the left on hover, for plain text nav links */
+.nav-link {
+  position: relative;
+  padding-bottom: 2px;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -3px;
+  height: 2px;
+  background: var(--fg);
+  transition: right 0.2s ease;
+}
+.nav-link:hover::after {
+  right: 0;
+}

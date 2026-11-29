@@ -17,7 +17,7 @@ export function Contact() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href={site.socials.email}
-              className="flex items-center gap-2 border border-fg bg-fg px-6 py-3 text-sm font-medium text-bg transition-colors hover:bg-accent hover:border-accent"
+              className="btn-pop flex items-center gap-2 border border-fg bg-fg px-6 py-3 text-sm font-medium text-bg"
             >
               <Mail size={16} />
               {site.email}

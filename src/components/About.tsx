@@ -28,7 +28,7 @@ export function About() {
             </div>
           </Reveal>
           <Reveal delay={0.2} className="md:col-span-2">
-            <div className="border border-border bg-bg-raised p-6">
+            <div className="box-pop bg-bg-raised p-6">
               <p className="font-mono-label text-xs text-muted">Quick facts</p>
               <dl className="mt-4 space-y-4 text-sm">
                 <div className="flex justify-between border-b border-border pb-3">

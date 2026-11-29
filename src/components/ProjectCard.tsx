@@ -6,7 +6,7 @@ import type { Project } from "@/data/projects";
 export function ProjectCard({ project }: { project: Project }) {
   const [from] = project.coverGradient;
   return (
-    <Link href={`/projects/${project.slug}`} className="card-hover group block h-full border border-border bg-bg-raised">
+    <Link href={`/projects/${project.slug}`} className="card-hover box-pop group block h-full bg-bg-raised">
       <div className="relative h-40 w-full overflow-hidden border-b border-border bg-bg">
         {project.coverImage ? (
           <Image

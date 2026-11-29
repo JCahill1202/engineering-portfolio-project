@@ -88,7 +88,7 @@ export default async function ProjectPage({
                     <a
                       key={l.label}
                       href={l.href}
-                      className="inline-flex items-center gap-1.5 border border-border px-4 py-2 text-sm transition-colors hover:border-accent hover:text-accent"
+                      className="btn-pop inline-flex items-center gap-1.5 border border-fg px-4 py-2 text-sm"
                     >
                       {l.label}
                       <ArrowUpRight size={14} />
@@ -130,7 +130,7 @@ export default async function ProjectPage({
               <ul className="mt-4 space-y-3">
                 {project.highlights.map((h) => (
                   <li key={h} className="flex gap-3 text-muted leading-relaxed">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-accent" />
+                    <span className="mt-2.5 h-[3px] w-3 shrink-0 bg-fg" />
                     {h}
                   </li>
                 ))}
@@ -138,7 +138,7 @@ export default async function ProjectPage({
             </Reveal>
 
             <Reveal delay={0.1}>
-              <div className="border border-border bg-bg-raised p-6">
+              <div className="box-pop bg-bg-raised p-6">
                 <p className="font-mono-label text-xs text-muted">Tools &amp; stack</p>
                 <div className="mt-4 flex flex-wrap gap-x-3 gap-y-1.5">
                   {project.tools.map((t) => (
@@ -170,7 +170,7 @@ export default async function ProjectPage({
               <h2 className="font-display text-xl font-semibold">Software Modes</h2>
               <div className="mt-6 grid gap-4 sm:grid-cols-3">
                 {project.modes.map((m) => (
-                  <div key={m.title} className="border border-border bg-bg-raised p-5">
+                  <div key={m.title} className="box-pop bg-bg-raised p-5">
                     <h3 className="font-medium">{m.title}</h3>
                     <p className="mt-2 text-sm text-muted leading-relaxed">{m.description}</p>
                   </div>
@@ -334,7 +334,7 @@ export default async function ProjectPage({
                   <Link
                     key={p.slug}
                     href={`/projects/${p.slug}`}
-                    className="card-hover border border-border bg-bg-raised p-4"
+                    className="card-hover box-pop bg-bg-raised p-4"
                   >
                     <span className="font-mono-label text-[11px] text-accent">{p.category}</span>
                     <p className="font-display mt-2 text-sm font-semibold">{p.title}</p>

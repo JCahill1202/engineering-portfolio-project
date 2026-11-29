@@ -38,7 +38,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="mt-8 grid max-w-lg grid-cols-3 border border-border"
+            className="box-pop mt-8 grid max-w-lg grid-cols-3"
           >
             {site.heroStats.map((s, i) => (
               <div
@@ -59,13 +59,13 @@ export function Hero() {
           >
             <a
               href="#projects"
-              className="border border-fg bg-fg px-6 py-3 text-sm font-medium text-bg transition-colors hover:bg-accent hover:border-accent"
+              className="btn-pop border border-fg bg-fg px-6 py-3 text-sm font-medium text-bg"
             >
               View projects
             </a>
             <a
               href="#contact"
-              className="border border-border px-6 py-3 text-sm font-medium text-fg transition-colors hover:border-accent hover:text-accent"
+              className="btn-pop border border-fg px-6 py-3 text-sm font-medium text-fg"
             >
               Get in touch
             </a>
@@ -89,7 +89,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.25 }}
           className="lg:col-span-2"
         >
-          <Link href="/projects/low-noise-amplifier" className="card-hover group block border border-border">
+          <Link href="/projects/low-noise-amplifier" className="card-hover box-pop group block">
             <div className="relative aspect-[4/3] w-full bg-bg-raised">
               <Image
                 src="/projects/low-noise-amplifier/schematic.png"
