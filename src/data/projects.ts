@@ -556,6 +556,69 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "low-noise-amplifier",
+    title: "Low-Noise MEMS Microphone Amplifier",
+    tagline: "A MEMS microphone preamp with multi-stage RC filtering and USB-C power, designed in KiCad",
+    category: "Analog Design",
+    featured: true,
+    year: "2026",
+    tools: ["KiCad", "Op-Amp", "MEMS Microphone", "LDO Regulator", "RC Filter Design"],
+    role: "Sole designer: schematic, PCB layout",
+    summary:
+      "A basic low-noise amplifier built around a MEMS microphone and a dual op-amp. RC networks throughout the circuit handle DC blocking, low- and high-pass filtering, and noise suppression between gain stages. A USB-C port supplies power, which an LDO regulator steps down from 5V to 3.3V, and the amplified output is available from either a 3.5mm audio jack or a set of test headers.",
+    highlights: [
+      "A MEMS microphone feeds a two-stage gain stage built around a TLV9062 dual op-amp",
+      "RC networks between stages handle DC blocking, low- and high-pass filtering, and noise suppression",
+      "USB-C input supplies power, stepped down from 5V to 3.3V by an AMS1117-3.3 LDO regulator",
+      "Output is broken out to both a 3.5mm audio jack and a set of test headers",
+    ],
+    specs: [
+      { label: "Power input", value: "USB-C" },
+      { label: "Regulated rail", value: "3.3V (AMS1117 LDO)" },
+      { label: "Microphone", value: "MEMS (IM68A13)" },
+      { label: "Op-amp", value: "TLV9062 (dual)" },
+    ],
+    coverGradient: ["#2dd4bf", "#134e4a"],
+    coverImage: {
+      src: "/projects/low-noise-amplifier/pcb-3d-preview.png",
+      alt: "3D render of the low-noise MEMS microphone amplifier PCB",
+    },
+    inProgress: true,
+    buildLog: [
+      {
+        date: "November 26, 2026",
+        title: "Schematic design",
+        description:
+          "Designed the full schematic in KiCad: a MEMS microphone feeding a two-stage TLV9062 op-amp gain stage, RC networks handling DC blocking and low/high-pass filtering between stages, USB-C power regulated down to 3.3V through an AMS1117 LDO, and an output broken out to a 3.5mm audio jack and test headers.",
+        images: [
+          {
+            src: "/projects/low-noise-amplifier/schematic.png",
+            alt: "KiCad schematic of the low-noise MEMS microphone amplifier",
+            caption: "KiCad schematic",
+          },
+        ],
+      },
+      {
+        date: "November 29, 2026",
+        title: "PCB layout and 3D preview",
+        description:
+          "Laid out a PCB from the schematic and rendered a 3D preview of the finished board in KiCad.",
+        images: [
+          {
+            src: "/projects/low-noise-amplifier/pcb-layout.png",
+            alt: "KiCad PCB layout for the low-noise MEMS microphone amplifier",
+            caption: "PCB layout",
+          },
+          {
+            src: "/projects/low-noise-amplifier/pcb-3d-preview.png",
+            alt: "3D render of the low-noise MEMS microphone amplifier PCB",
+            caption: "3D board preview",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "magnetic-chess-set",
     title: "Magnetic 3D-Printed Chess Set",
     tagline: "A fully original chess set with magnets in every piece and every board square",

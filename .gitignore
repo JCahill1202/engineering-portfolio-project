@@ -44,6 +44,7 @@ yarn-error.log*
 /TTT KiCad/
 /PCB Pics/
 /PCB Pics.zip
+/Audio Amplifier Project Uploads/
 
 # typescript
 *.tsbuildinfo
