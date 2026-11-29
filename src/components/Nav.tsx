@@ -23,8 +23,8 @@ export function Nav() {
 
   return (
     <header
-      className={`fixed top-0 z-50 w-full transition-colors duration-300 ${
-        scrolled ? "border-b border-border bg-bg/80 backdrop-blur-md" : "border-b border-transparent"
+      className={`fixed top-0 z-50 w-full border-b transition-colors duration-300 ${
+        scrolled ? "border-border bg-bg/90 backdrop-blur-md" : "border-transparent"
       }`}
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
@@ -37,7 +37,7 @@ export function Nav() {
             <li key={l.href}>
               <Link
                 href={l.href}
-                className="font-mono-label text-xs uppercase text-muted transition-colors hover:text-fg"
+                className="font-mono-label text-sm text-muted transition-colors hover:text-fg"
               >
                 {l.label}
               </Link>
@@ -46,7 +46,7 @@ export function Nav() {
         </ul>
         <a
           href={site.resumeUrl}
-          className="font-mono-label rounded-full border border-border px-4 py-1.5 text-xs uppercase text-fg transition-colors hover:border-accent hover:text-accent"
+          className="font-mono-label border border-border px-4 py-1.5 text-sm text-fg transition-colors hover:border-accent hover:text-accent"
         >
           Resume
         </a>

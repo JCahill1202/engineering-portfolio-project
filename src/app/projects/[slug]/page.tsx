@@ -58,20 +58,20 @@ export default async function ProjectPage({
               </Link>
 
               {project.isExample && (
-                <div className="mt-6 rounded-xl border border-accent-2/30 bg-accent-2/5 px-5 py-3 text-sm text-accent-2">
+                <div className="mt-6 border border-accent-2/40 bg-bg-raised px-5 py-3 text-sm text-accent-2">
                   This is an illustrative example project, not real work. It will be replaced with an actual
                   project.
                 </div>
               )}
               {project.inProgress && (
-                <div className="mt-6 rounded-xl border border-accent/30 bg-accent/5 px-5 py-3 text-sm text-accent">
+                <div className="mt-6 border border-accent-2/40 bg-bg-raised px-5 py-3 text-sm text-accent-2">
                   This project is a work in progress. The build log below shows the process and iterations
                   so far, and will keep growing as more work is done.
                 </div>
               )}
 
               <div className="mt-6 flex items-center gap-3">
-                <span className="font-mono-label text-xs uppercase text-accent">{project.category}</span>
+                <span className="font-mono-label text-xs text-accent">{project.category}</span>
                 <span className="h-1 w-1 rounded-full bg-border" />
                 <span className="text-xs text-muted">{project.year}</span>
               </div>
@@ -88,7 +88,7 @@ export default async function ProjectPage({
                     <a
                       key={l.label}
                       href={l.href}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-border px-4 py-2 text-sm transition-colors hover:border-accent hover:text-accent"
+                      className="inline-flex items-center gap-1.5 border border-border px-4 py-2 text-sm transition-colors hover:border-accent hover:text-accent"
                     >
                       {l.label}
                       <ArrowUpRight size={14} />
@@ -102,7 +102,7 @@ export default async function ProjectPage({
 
         <section className="mx-auto max-w-4xl px-6 py-16">
           <div
-            className="relative mb-12 flex h-56 items-center justify-center overflow-hidden rounded-2xl border border-border sm:h-72"
+            className="relative mb-12 flex h-56 items-center justify-center overflow-hidden border border-border sm:h-72"
             style={{ background: `linear-gradient(135deg, ${from}22, ${to}22)` }}
           >
             {project.coverImage ? (
@@ -130,7 +130,7 @@ export default async function ProjectPage({
               <ul className="mt-4 space-y-3">
                 {project.highlights.map((h) => (
                   <li key={h} className="flex gap-3 text-muted leading-relaxed">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-accent" />
                     {h}
                   </li>
                 ))}
@@ -138,11 +138,11 @@ export default async function ProjectPage({
             </Reveal>
 
             <Reveal delay={0.1}>
-              <div className="rounded-2xl border border-border bg-bg-raised p-6">
-                <p className="font-mono-label text-xs uppercase text-muted">Tools &amp; Stack</p>
-                <div className="mt-4 flex flex-wrap gap-2">
+              <div className="border border-border bg-bg-raised p-6">
+                <p className="font-mono-label text-xs text-muted">Tools &amp; stack</p>
+                <div className="mt-4 flex flex-wrap gap-x-3 gap-y-1.5">
                   {project.tools.map((t) => (
-                    <span key={t} className="rounded-full border border-border px-2.5 py-1 text-xs text-muted">
+                    <span key={t} className="font-mono-label text-xs text-muted">
                       {t}
                     </span>
                   ))}
@@ -150,7 +150,7 @@ export default async function ProjectPage({
 
                 {project.specs && project.specs.length > 0 && (
                   <>
-                    <p className="font-mono-label mt-6 text-xs uppercase text-muted">Specs</p>
+                    <p className="font-mono-label mt-6 text-xs text-muted">Specs</p>
                     <dl className="mt-4 space-y-3">
                       {project.specs.map((s) => (
                         <div key={s.label} className="flex justify-between border-b border-border pb-2 text-sm">
@@ -170,7 +170,7 @@ export default async function ProjectPage({
               <h2 className="font-display text-xl font-semibold">Software Modes</h2>
               <div className="mt-6 grid gap-4 sm:grid-cols-3">
                 {project.modes.map((m) => (
-                  <div key={m.title} className="rounded-2xl border border-border bg-bg-raised p-5">
+                  <div key={m.title} className="border border-border bg-bg-raised p-5">
                     <h3 className="font-medium">{m.title}</h3>
                     <p className="mt-2 text-sm text-muted leading-relaxed">{m.description}</p>
                   </div>
@@ -196,7 +196,7 @@ export default async function ProjectPage({
                     </div>
                   )}
                   {variant.video && (
-                    <div className="mt-6 w-full max-w-[220px] overflow-hidden rounded-2xl border border-border bg-bg-raised">
+                    <div className="mt-6 w-full max-w-[220px] overflow-hidden border border-border bg-bg-raised">
                       <video
                         src={variant.video.src}
                         autoPlay
@@ -206,7 +206,7 @@ export default async function ProjectPage({
                         className="w-full"
                       />
                       {variant.video.caption && (
-                        <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs uppercase text-muted">
+                        <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs text-muted">
                           {variant.video.caption}
                         </p>
                       )}
@@ -214,7 +214,7 @@ export default async function ProjectPage({
                   )}
                   <div className="mt-6 grid gap-4 sm:grid-cols-2">
                     {variant.images.map((img) => (
-                      <div key={img.src} className="overflow-hidden rounded-2xl border border-border bg-bg-raised">
+                      <div key={img.src} className="overflow-hidden border border-border bg-bg-raised">
                         <div className="relative aspect-[4/3] w-full">
                           <Image
                             src={img.src}
@@ -225,7 +225,7 @@ export default async function ProjectPage({
                           />
                         </div>
                         {img.caption && (
-                          <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs uppercase text-muted">
+                          <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs text-muted">
                             {img.caption}
                           </p>
                         )}
@@ -242,7 +242,7 @@ export default async function ProjectPage({
               <h2 className="font-display text-xl font-semibold">Gallery</h2>
               <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {project.gallery.map((img) => (
-                  <div key={img.src} className="overflow-hidden rounded-2xl border border-border bg-bg-raised">
+                  <div key={img.src} className="overflow-hidden border border-border bg-bg-raised">
                     <div className="relative aspect-[4/3] w-full">
                       <Image
                         src={img.src}
@@ -253,7 +253,7 @@ export default async function ProjectPage({
                       />
                     </div>
                     {img.caption && (
-                      <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs uppercase text-muted">
+                      <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs text-muted">
                         {img.caption}
                       </p>
                     )}
@@ -269,9 +269,9 @@ export default async function ProjectPage({
               <div className="relative mt-8 space-y-14">
                 <div className="absolute left-[7px] top-2 bottom-2 w-px bg-border" />
                 {project.buildLog.map((entry) => (
-                  <Reveal key={entry.date + entry.title} className="relative pl-8">
+                  <div key={entry.date + entry.title} className="relative pl-8">
                     <span className="absolute left-0 top-1.5 h-3.5 w-3.5 rounded-full border-2 border-accent bg-bg" />
-                    <p className="font-mono-label text-xs uppercase text-accent">{entry.date}</p>
+                    <p className="font-mono-label text-xs text-accent">{entry.date}</p>
                     <h3 className="font-display mt-1 text-lg font-semibold">{entry.title}</h3>
                     <p className="mt-2 max-w-2xl text-muted leading-relaxed">{entry.description}</p>
 
@@ -280,11 +280,11 @@ export default async function ProjectPage({
                         {entry.videos.map((vid) => (
                           <div
                             key={vid.src}
-                            className="w-full max-w-[220px] overflow-hidden rounded-2xl border border-border bg-bg-raised"
+                            className="w-full max-w-[220px] overflow-hidden border border-border bg-bg-raised"
                           >
                             <video src={vid.src} autoPlay loop muted playsInline className="w-full" />
                             {vid.caption && (
-                              <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs uppercase text-muted">
+                              <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs text-muted">
                                 {vid.caption}
                               </p>
                             )}
@@ -298,7 +298,7 @@ export default async function ProjectPage({
                         {entry.images.map((img) => (
                           <div
                             key={img.src}
-                            className="overflow-hidden rounded-2xl border border-border bg-bg-raised"
+                            className="overflow-hidden border border-border bg-bg-raised"
                           >
                             <div className="relative aspect-[4/3] w-full">
                               <Image
@@ -310,7 +310,7 @@ export default async function ProjectPage({
                               />
                             </div>
                             {img.caption && (
-                              <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs uppercase text-muted">
+                              <p className="font-mono-label border-t border-border px-4 py-2.5 text-xs text-muted">
                                 {img.caption}
                               </p>
                             )}
@@ -318,7 +318,7 @@ export default async function ProjectPage({
                         ))}
                       </div>
                     )}
-                  </Reveal>
+                  </div>
                 ))}
               </div>
             </div>
@@ -334,9 +334,9 @@ export default async function ProjectPage({
                   <Link
                     key={p.slug}
                     href={`/projects/${p.slug}`}
-                    className="card-hover rounded-xl border border-border bg-bg-raised p-4"
+                    className="card-hover border border-border bg-bg-raised p-4"
                   >
-                    <span className="font-mono-label text-[11px] uppercase text-accent">{p.category}</span>
+                    <span className="font-mono-label text-[11px] text-accent">{p.category}</span>
                     <p className="font-display mt-2 text-sm font-semibold">{p.title}</p>
                   </Link>
                 ))}

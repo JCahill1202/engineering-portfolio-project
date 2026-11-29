@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #05070a;
-  --bg-raised: #0a0e14;
-  --fg: #e7edf5;
-  --muted: #8a96a8;
-  --border: #1c2430;
-  --accent: #22d3ee;
-  --accent-2: #f5a524;
+  --bg: #eceef0;
+  --bg-raised: #f7f8f7;
+  --fg: #1b2022;
+  --muted: #5b6360;
+  --border: #ccd2cd;
+  --accent: #1e5aa8;
+  --accent-2: #a8650f;
 }
 
 @theme inline {
@@ -19,8 +19,8 @@
   --color-accent: var(--accent);
   --color-accent-2: var(--accent-2);
   --font-sans: var(--font-sans);
+  --font-display: var(--font-sans);
   --font-mono: var(--font-mono);
-  --font-display: var(--font-display);
 }
 
 * {
@@ -33,8 +33,8 @@ body {
 }
 
 ::selection {
-  background: rgba(34, 211, 238, 0.2);
-  color: #a5f3fc;
+  background: rgba(30, 90, 168, 0.16);
+  color: #11375f;
 }
 
 ::-webkit-scrollbar {
@@ -48,48 +48,25 @@ body {
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #2a3444;
+  background: #a8b0ab;
 }
 
-/* Blueprint / circuit-board backdrop */
+/* Faint drafting-paper grid, used sparingly behind title/hero blocks */
 .bg-grid {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    linear-gradient(to right, rgba(27, 32, 34, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27, 32, 34, 0.055) 1px, transparent 1px);
   background-size: 44px 44px;
 }
 
-.bg-dot {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
-  background-size: 22px 22px;
-}
-
-.text-glow {
-  text-shadow: 0 0 24px rgba(34, 211, 238, 0.35);
-}
-
 .card-hover {
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+  transition: border-color 0.2s ease;
 }
 .card-hover:hover {
-  transform: translateY(-4px);
-  border-color: rgba(34, 211, 238, 0.4);
-  box-shadow: 0 20px 60px -20px rgba(34, 211, 238, 0.25);
+  border-color: var(--accent);
 }
 
 .font-mono-label {
   font-family: var(--font-mono);
-  letter-spacing: 0.08em;
-}
-
-@keyframes pulse-slow {
-  0%, 100% { opacity: 0.5; }
-  50% { opacity: 1; }
-}
-.animate-pulse-slow {
-  animation: pulse-slow 3s ease-in-out infinite;
-}
-
-@keyframes trace {
-  to { stroke-dashoffset: 0; }
+  letter-spacing: 0.02em;
 }

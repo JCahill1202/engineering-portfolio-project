@@ -1,7 +1,7 @@
 // Edit this file with your real info. It drives the hero, metadata, and contact section.
 export const site = {
   name: "Jack Cahill",
-  role: "Physics Major · Electrical Engineering Minor",
+  role: "Physics Major, Electrical Engineering Minor",
   tagline:
     "Physics major with a passion for electronics who likes to dabble in programming. When I start a project I'll learn all the skills necessary to take it from an idea to a polished and tested final product.",
   location: "Boston, MA",

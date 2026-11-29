@@ -7,7 +7,7 @@ export function Footer() {
         <p>
           © {new Date().getFullYear()} {site.name}. Built with Next.js &amp; Tailwind.
         </p>
-        <p className="font-mono-label uppercase">Designed &amp; developed from scratch</p>
+        <p className="font-mono-label">Designed &amp; developed from scratch</p>
       </div>
     </footer>
   );

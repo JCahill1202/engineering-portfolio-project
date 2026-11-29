@@ -6,7 +6,7 @@ export function About() {
   return (
     <section id="about" className="relative border-t border-border py-24">
       <div className="mx-auto max-w-6xl px-6">
-        <SectionHeading kicker="About" title="Background" />
+        <SectionHeading index="01" title="Background" />
         <div className="grid gap-10 md:grid-cols-5">
           <Reveal delay={0.1} className="md:col-span-3">
             <div className="space-y-4 text-muted leading-relaxed">
@@ -28,8 +28,8 @@ export function About() {
             </div>
           </Reveal>
           <Reveal delay={0.2} className="md:col-span-2">
-            <div className="rounded-2xl border border-border bg-bg-raised p-6">
-              <p className="font-mono-label text-xs uppercase text-muted">Quick facts</p>
+            <div className="border border-border bg-bg-raised p-6">
+              <p className="font-mono-label text-xs text-muted">Quick facts</p>
               <dl className="mt-4 space-y-4 text-sm">
                 <div className="flex justify-between border-b border-border pb-3">
                   <dt className="text-muted">Location</dt>
