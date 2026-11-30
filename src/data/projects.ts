@@ -85,7 +85,7 @@ export const projects: Project[] = [
       "Documenting the full design process from first prototype through later revisions, not just a polished final result",
       "Evolved from purely discrete toggle-switch and RGB LED circuits to an Arduino-driven build with joystick input",
     ],
-    coverGradient: ["#22d3ee", "#818cf8"],
+    coverGradient: ["#a9835a", "#2b2018"],
     coverImage: {
       src: "/projects/tic-tac-toe/finished-prototype.jpeg",
       alt: "Finished tic-tac-toe prototype in its labeled 3D-printed housing",
@@ -400,7 +400,7 @@ export const projects: Project[] = [
       { label: "Ranging", value: "Ultrasonic" },
       { label: "Planned launcher", value: "NERF, trajectory-calculated" },
     ],
-    coverGradient: ["#f87171", "#7f1d1d"],
+    coverGradient: ["#a9835a", "#2b2018"],
     coverImage: {
       src: "/projects/defense-turret/lazy-susan-bearing-cover.png",
       alt: "CAD model of a turret base built around a Lazy Susan bearing",
@@ -479,7 +479,7 @@ export const projects: Project[] = [
       "Hand-soldered dead-bug style prototypes of both circuits directly on the ICs' leads to validate each design before committing to a board",
     ],
     specs: [{ label: "Supply", value: "+5 V" }],
-    coverGradient: ["#f472b6", "#f5a524"],
+    coverGradient: ["#a9835a", "#2b2018"],
     coverImage: {
       src: "/projects/555-timer-led-pcbs/bistable-pcb-render.png",
       alt: "3D render of the bistable 555 timer PCB",
@@ -578,7 +578,7 @@ export const projects: Project[] = [
       { label: "Microphone", value: "MEMS (IM68A13)" },
       { label: "Op-amp", value: "TLV9062 (dual)" },
     ],
-    coverGradient: ["#2dd4bf", "#134e4a"],
+    coverGradient: ["#a9835a", "#2b2018"],
     coverImage: {
       src: "/projects/low-noise-amplifier/pcb-3d-preview.png",
       alt: "3D render of the low-noise MEMS microphone amplifier PCB",
@@ -641,7 +641,7 @@ export const projects: Project[] = [
       { label: "Colors", value: "3" },
       { label: "Print process", value: "FDM, pause/resume for magnets" },
     ],
-    coverGradient: ["#facc15", "#92400e"],
+    coverGradient: ["#a9835a", "#2b2018"],
     coverImage: {
       src: "/projects/chess-set/chess-board.jpeg",
       alt: "The finished 3D-printed magnetic chess set, fully set up",
@@ -712,7 +712,7 @@ export const projects: Project[] = [
       { label: "Update interval", value: "60 s" },
       { label: "Connectivity", value: "WiFi + weather API" },
     ],
-    coverGradient: ["#38bdf8", "#0f172a"],
+    coverGradient: ["#a9835a", "#2b2018"],
     coverImage: {
       src: "/projects/weather-display/weather-display-test.jpeg",
       alt: "Breadboard test of the ESP32 and OLED showing live weather data for Boston",
@@ -750,7 +750,7 @@ export const projects: Project[] = [
       "Designed as independent, one-off parts rather than components of a single system, each exploring a different mounting, organizing, or holding mechanism",
       "Ranges from consumer accessory concepts (AirPods and MagSafe chargers, a Wii Remote charging dock) to household organizers (utensils, toothbrushes, sponges) and mounting hardware",
     ],
-    coverGradient: ["#94a3b8", "#334155"],
+    coverGradient: ["#a9835a", "#2b2018"],
     coverImage: {
       src: "/projects/misc-3d-models/wii-remote-holder-cover.png",
       alt: "SolidWorks model of a 4-slot Wii Remote charging dock",

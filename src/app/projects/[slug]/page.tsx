@@ -196,7 +196,7 @@ export default async function ProjectPage({
                     </div>
                   )}
                   {variant.video && (
-                    <div className="mt-6 w-full max-w-[220px] overflow-hidden border border-border bg-bg-raised">
+                    <div className="mt-6 w-full max-w-[220px] overflow-hidden thumb-pop bg-bg-raised">
                       <video
                         src={variant.video.src}
                         autoPlay
@@ -214,7 +214,7 @@ export default async function ProjectPage({
                   )}
                   <div className="mt-6 grid gap-4 sm:grid-cols-2">
                     {variant.images.map((img) => (
-                      <div key={img.src} className="overflow-hidden border border-border bg-bg-raised">
+                      <div key={img.src} className="overflow-hidden thumb-pop bg-bg-raised">
                         <div className="relative aspect-[4/3] w-full">
                           <Image
                             src={img.src}
@@ -242,7 +242,7 @@ export default async function ProjectPage({
               <h2 className="font-display text-xl font-semibold">Gallery</h2>
               <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {project.gallery.map((img) => (
-                  <div key={img.src} className="overflow-hidden border border-border bg-bg-raised">
+                  <div key={img.src} className="overflow-hidden thumb-pop bg-bg-raised">
                     <div className="relative aspect-[4/3] w-full">
                       <Image
                         src={img.src}
@@ -280,7 +280,7 @@ export default async function ProjectPage({
                         {entry.videos.map((vid) => (
                           <div
                             key={vid.src}
-                            className="w-full max-w-[220px] overflow-hidden border border-border bg-bg-raised"
+                            className="w-full max-w-[220px] overflow-hidden thumb-pop bg-bg-raised"
                           >
                             <video src={vid.src} autoPlay loop muted playsInline className="w-full" />
                             {vid.caption && (
@@ -298,7 +298,7 @@ export default async function ProjectPage({
                         {entry.images.map((img) => (
                           <div
                             key={img.src}
-                            className="overflow-hidden border border-border bg-bg-raised"
+                            className="overflow-hidden thumb-pop bg-bg-raised"
                           >
                             <div className="relative aspect-[4/3] w-full">
                               <Image

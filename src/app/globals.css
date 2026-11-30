@@ -77,6 +77,12 @@ body {
   border-bottom: 3px solid var(--fg);
 }
 
+/* Lighter bottom edge for repeated thumbnails (gallery/build-log/variant images) */
+.thumb-pop {
+  border: 1px solid var(--border);
+  border-bottom: 2px solid var(--accent-2);
+}
+
 /* Hard-edged offset shadow for buttons and other primary interactive controls */
 .btn-pop {
   transition: transform 0.15s ease, box-shadow 0.15s ease;
